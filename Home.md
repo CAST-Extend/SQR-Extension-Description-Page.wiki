@@ -2,7 +2,8 @@ Welcome to the SQR-Extension-Description-Page wiki!
 
 >Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "SQR Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis.
 
-*** 
+***
+
 >Warning: Extension described in this document is delivered as-is. This Extension is made available by CAST User Community. This Extension is governed by Open Source License. Please consider all necessary steps to validate and to test this Extension in your environment before using it in production
 
 # 1. Description
@@ -19,7 +20,6 @@ The Extension is a UA. Since it is a UA/UI, the Extension is intended to exten
 * Key notes: Current version
 
 ## 1.2 Use cases
- 
 * Technology: Hyperion SQR Production Reporting
 * Techno type: Reports
 * KD: Yes
