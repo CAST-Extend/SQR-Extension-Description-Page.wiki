@@ -40,15 +40,6 @@ The following table gives list of CAST AIP configuration where Extension has be
 
 ## 2.2 Other Technology Compatibility
 No additional information is available
- 
-## 2.3 Recent Implementation
-|Date   | CAST Version |  Extension Version | Key Notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| December 2006   | V5.7   | V1.0   | CapGemini France   |
-| September 2010   | V6.4   | V2.0   | FHLB   |
-|    | V7.0.x   | V2.1   | ATOS, Wipro   |
-| October 2014   | V7.3.x   | V2.2   | AT&T   |
-| September 2016   | V7.3.x, 8.x   | V2.3   | Current version   |
 
 # 3. Prerequisites and Installation
 
