@@ -6,6 +6,9 @@ Welcome to the SQR-Extension-Description-Page wiki!
 
 >Warning: Extension described in this document is delivered as-is. This Extension is made available by CAST User Community. This Extension is governed by Open Source License. Please consider all necessary steps to validate and to test this Extension in your environment before using it in production
 
+## AIP Console Compatibility Instruction
+ Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet.
+
 # 1. Description
 This extension analyzes Hyperion SQR Production Reporting Files.
 The Extension should be used in the following situation:
