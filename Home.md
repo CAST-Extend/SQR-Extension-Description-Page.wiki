@@ -36,10 +36,11 @@ The Extension is a UA. Since it is a UA/UI, the Extension is intended to exten
 The following table gives list of CAST AIP configuration where Extension has been implemented: 
 
 |CAST AIP Release   | Has previously worked |  In version of Extension |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| 7.3.x Where X>=7.3.6  | Yes   | Current version (V2.3)   |
-| 8.x   | Yes   | Current version (V2.3)   |
-| Quality Rules   | No   | 
+| ----------------- | --------------------- |  ----------------------- |
+| 7.3.x where X>=7.3.6  | Yes               | Current version (V2.3)   |
+| 8.x               | Yes                   | Current version (V2.3)   |
+| Quality Rules     | No                    |                          |
+| Technical Sizes   | No                    |                          |
 
 ## 2.2 Other Technology Compatibility
 No additional information is available
@@ -86,11 +87,11 @@ Nothing specific. 
 ## 4.3 Extension of Technology Coverage, with UA/UI
 In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
 
-The source code for BIRT reports need to be delivered with the following file extensions:
+The source code for SQR reports need to be delivered with the following file extensions:
 
-|Source code type   | Required extension   |  Mandatory/Optional   | Comments   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| BIRT Report file   | *.sqr, *.sqr_def, *.sqr_set, *.sqr_proc, *.sqr_com, *.sqi   | Mandatory   |
+|Source code type   | Required extension                                          |  Mandatory/Optional   | Comments        |
+| ----------------- | ----------------------------------------------------------- |  -------------------- | -------------   |
+| BIRT Report file  | *.sqr, *.sqr_def, *.sqr_set, *.sqr_proc, *.sqr_com, *.sqi   | Mandatory             |                 |
 
 ### Pre-processors for UAs/UIs 
 Not applicable
@@ -109,13 +110,13 @@ No additional information is available.
 * SQR Procedure
 
 ## 5.3 Links
-* Typed links from SQR Program to SQL Tables and Views
-* Typed Links from SQR Procedure to SQL Tables and Views
-* Include Link from SQR Program to SQR Procedure
-* Include Link from one SQR Procedure to another SQR Procedure 
+* UseLink link from SQR Program   to SQL Table / SQL View
+* UseLink link from SQR Procedure to SQL Table / SQL View
+* Include link from SQR Program   to SQR Procedure
+* Include link from SQR Procedure to another SQR Procedure 
 
 ## 5.4 Quality Rules
-No Quality rules available for this Extension
+No Quality rules available for this extension
 
 # 6. Known Limitations
 Nothing Specific
